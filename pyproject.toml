@@ -1,0 +1,24 @@
+[project]
+name = "mcp-shop-server"
+version = "0.1.0"
+description = "A standalone MCP server (FastMCP, stdio transport) over a small SQLite shop DB."
+readme = "README.md"
+authors = [
+    { name = "tetrabux", email = "mg1610cr@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "mcp[cli]>=1.28.1",
+]
+
+[project.scripts]
+mcp-shop-server = "mcp_shop_server:main"
+
+[build-system]
+requires = ["uv_build>=0.11.17,<0.12.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.1.1",
+]
